@@ -46,7 +46,7 @@ export class Md50Factory {
           }
         ]
       }
-    } as Partial<IMarketDataSnapshotFullRefresh>
+    }
   }
 
   public BidOfferRequest (symbol: string): Partial<IMarketDataRequest> {
@@ -77,6 +77,6 @@ export class Md50Factory {
           }
         ]
       }
-    } as Partial<IMarketDataRequest>
+    }
   }
 }

@@ -32,12 +32,12 @@
     "typescript": "$typescript"
   },
   "devDependencies": {
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.1.1",
     "@types/lodash": "^4.17.28",
     "@types/node": "^26.6.12",
     "@types/sax": "^1.2.7",
-    "eslint": "^9.39.4",
-    "eslint-config-love": "^151.0.0",
+    "eslint": "^10.17.0",
+    "eslint-config-love": "^158.0.0",
     "madge": "^8.0.0",
     "ts-jest": "^29.4.16",
     "typescript": "^6.0.3"
